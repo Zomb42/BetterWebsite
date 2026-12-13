@@ -1,4 +1,5 @@
 # Saying Sorry
+Format: poetry
 
 Sometimes, I feel like it's nice to get rained on
 To see your world bubble up into blurry blotches
